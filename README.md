@@ -166,7 +166,7 @@ Execute the program using runserver command.
     </body>
 </html>
 '''
-git
+
 ## OUTPUT
 ![alt text](<Screenshot 2026-12-01 192018.png>)
 
